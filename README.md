@@ -27,6 +27,7 @@ Checked est une solution complète de gestion de présence conçue pour modernis
 * shared_preferences : Gestion de la session et du token JWT.
 
 🚀 Installation
+
 Prérequis
 - Flutter SDK (dernière version stable)
 - Un environnement Laravel fonctionnel pour l'API
@@ -46,7 +47,9 @@ L'application génère des rapports incluant :
 - Statuts (Présent, Retard, Absent).
  
 📝 Licence
+
 Distribué sous la licence MIT. Voir LICENSE pour plus d'informations.
 👨‍💻 Développeur
+
 Nathalie Taffot – (https://www.linkedin.com/in/nathalie-taffot-0b6b931b4/)
 Projet réalisé à : Yaoundé, Cameroun 🇨🇲 
